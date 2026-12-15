@@ -1,3 +1,5 @@
+// LeetCode 1071 - Greatest Common Divisor of Strings (Easy)
+
 /**
  * @param {string} str1
  * @param {string} str2

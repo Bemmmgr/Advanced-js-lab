@@ -1,3 +1,5 @@
+// LeetCode 1768 - Merge Strings Alternately (Easy)
+
 /**
  * @param {string} word1
  * @param {string} word2
